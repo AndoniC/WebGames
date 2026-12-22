@@ -1,0 +1,1281 @@
+{
+  "type": "letras",
+  "rows": 17,
+  "cols": 12,
+  "grid": [
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "BUNKER",
+            "startPos": "right",
+            "textDir": "v-down"
+          },
+          {
+            "text": "OQUEDAD",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "NOVELAS POR TV",
+            "startPos": "right",
+            "textDir": "v-down"
+          },
+          {
+            "text": "ESTAR VACANTE",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "ESTAÑO",
+            "startPos": "right",
+            "textDir": "v-down"
+          },
+          {
+            "text": "EXTRAÑA",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "ZORRO ARTICO",
+            "startPos": "right",
+            "textDir": "v-down"
+          },
+          {
+            "text": "AU",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "QUE ADULAN",
+            "startPos": "right",
+            "textDir": "v-down"
+          },
+          {
+            "text": "BARRA IMANADA",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "APOYAR",
+            "startPos": "right",
+            "textDir": "v-down"
+          },
+          {
+            "text": "ACHAQUE",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "A"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "V"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "CAMARA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "RELATIVOS AL CURA",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "RAMAS DE OLIVO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "CARNE",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "M"
+      },
+      {
+        "t": "w",
+        "v": "U"
+      },
+      {
+        "t": "w",
+        "v": "J"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "BROTAN",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "COSTOSO",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "M"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "SUFIJO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "VILLA DE ALICANTE",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "VOCAL",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "CALIDAD DE AZAROSO",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "A"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "VOCAL EN PL.",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "PREPOSICION",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "REGALAR",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "SUR",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "TESLA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "CARENADURA",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "OBSERVA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "RIÑON",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "V"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "LITRO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "AMARRAS",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "ASTRO REY",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "DIA DEL SANTO",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "AVENAR",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "TEJIDO DE MALLA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "TEORICAS",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "CARTUCHERA",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "ARTICULO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "ACCION DE ABRIR",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "SONDEAR",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "NUEVO",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "OCCIDENTE",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "PASTA DULCE",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "FOSFORO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "CONTRACCION",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "P"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "ALEGRIA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "HEMBRAS DEL LEON",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "M"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "AUMENTATIVO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "RALA",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "VOCAL",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "ALUMINIO",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "TARARI",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "RADIO ESTATAL",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "CULPADA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "ISLA MADREPORICA",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "MORAR",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "REZAR",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "L"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "MARQUE LA TARA",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "TEXTUAL",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "INDIO FUEGUINO",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "APOCOPE DE UNO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "AMENA",
+            "startPos": "bottom",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "U"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "SISADO DE  NUEVO",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "TRINIDAD Y TOBAGO",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "E"
+      },
+      {
+        "t": "w",
+        "v": "V"
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "O"
+      }
+    ],
+    [
+      {
+        "t": "w",
+        "v": "G"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "NUMEROS ROMANOS",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "VOCAL",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "I"
+      },
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "HIJO DE JACOB",
+            "startPos": "right",
+            "textDir": "h-right"
+          },
+          {
+            "text": "NORTE",
+            "startPos": "bottom",
+            "textDir": "v-down"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      }
+    ],
+    [
+      {
+        "t": "b",
+        "v": "",
+        "clues": [
+          {
+            "text": "FAM., FARSA TEATRAL",
+            "startPos": "right",
+            "textDir": "h-right"
+          }
+        ]
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "S"
+      },
+      {
+        "t": "w",
+        "v": "T"
+      },
+      {
+        "t": "w",
+        "v": "R"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "C"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "N"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      },
+      {
+        "t": "w",
+        "v": "D"
+      },
+      {
+        "t": "w",
+        "v": "A"
+      }
+    ]
+  ]
+}

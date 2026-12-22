@@ -1,0 +1,91 @@
+name: webgames
+
+services:
+
+  # 1. BASE DE DATOS (PostgreSQL)
+  postgresdb:
+    build:
+      context: ./postgres
+      dockerfile: postgres.Dockerfile
+    container_name: template-psqldb
+    image: template-psqldb-image
+    ports:
+      - "5435:5432"
+    restart: always
+    volumes:
+      - data_psql:/var/lib/postgresql/data
+    logging:
+      options:
+        max-size: 50m
+
+  # 2. API (Python/Flask + waitress)
+  # api:
+  #   build:
+  #     context: .
+  #     dockerfile: api/api.Dockerfile
+  #   container_name: template-api-container
+  #   image: template-api-image
+  #   ports:
+  #     - "5052:5052"
+  #   env_file:
+  #     - ./api/api.env
+  #   environment:
+  #     DB_HOST: template-psqldb
+  #     DB_PORT: "5432"
+  #   depends_on:
+  #     - postgresdb
+  #   #   command: ["waitress-serve", "--host=0.0.0.0", "--port=5052", "--threads=32", "--channel-request-lookahead=5", "api:app"]
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices:
+  #           - driver: nvidia
+  #             count: all
+  #             capabilities: [gpu]
+  #   restart: always
+  #   logging:
+  #     options:
+  #       max-size: 50m
+    
+
+  # 3. API NO GPU (Python/Flask + waitress, sin CUDA)
+  # api-nogpu:
+  #   build:
+  #     context: .
+  #     dockerfile: api_nogpu/api_nogpu.Dockerfile
+  #   container_name: template-api-nogpu-container
+  #   image: template-api-nogpu-image
+  #   ports:
+  #     - "5053:5053"
+  #   env_file:
+  #     - ./api_nogpu/api_nogpu.env
+  #   environment:
+  #     DB_HOST: template-psqldb
+  #     DB_PORT: "5432"
+  #   depends_on:
+  #     - postgresdb
+  #   restart: always
+  #   logging:
+  #     options:
+  #       max-size: 50m
+
+  # 4. FRONTEND (React + Nginx)
+  # El codigo fuente se monta como volumen; startup.sh compila y arranca Nginx.
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: frontend.Dockerfile
+    container_name: webgames-frontend-container
+    image: webgames-frontend-image
+    command: ["sh", "/app/startup.sh"]
+    ports:
+      - "8555:80"
+    restart: always
+    volumes:
+      - ./frontend:/app
+    logging:
+      options:
+        max-size: 50m
+
+volumes:
+  data_psql:
