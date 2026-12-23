@@ -1,0 +1,4002 @@
+[
+  {
+    "nombre": "Saitama",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Genos",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Tatsumaki",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Fubuki",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Bang (Silver Fang)",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "King",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Mumen Rider",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Sonic (Speed-o'-Sound Sonic)",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Garou",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Atomic Samurai",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Child Emperor",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Metal Knight",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Zombieman",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Drive Knight",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Pig God",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Superalloy Darkshine",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Watchdog Man",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Flashy Flash",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Tanktop Master",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Metal Bat",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Puri-Puri Prisoner",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Amai Mask",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Bomb",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Suiryu",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Boros",
+    "anime": "One Punch Man"
+  },
+  {
+    "nombre": "Tanjiro Kamado",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Nezuko Kamado",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Zenitsu Agatsuma",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Inosuke Hashibira",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Giyu Tomioka",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Shinobu Kocho",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Kyojuro Rengoku",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Tengen Uzui",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Muichiro Tokito",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Mitsuri Kanroji",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Obanai Iguro",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Sanemi Shinazugawa",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Gyomei Himejima",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Kanao Tsuyuri",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Genya Shinazugawa",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Muzan Kibutsuji",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Akaza",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Doma",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Kokushibo",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Daki",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Gyutaro",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Rui",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Enmu",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Sakonji Urokodaki",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Kagaya Ubuyashiki",
+    "anime": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "nombre": "Izuku Midoriya",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Katsuki Bakugo",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Shoto Todoroki",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Ochaco Uraraka",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Tenya Iida",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "All Might",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Shota Aizawa",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Eijiro Kirishima",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Tsuyu Asui",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Momo Yaoyorozu",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Denki Kaminari",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Fumikage Tokoyami",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Mina Ashido",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Kyoka Jiro",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Minoru Mineta",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Endeavor",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Hawks",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Mirio Togata",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Nejire Hado",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Tamaki Amajiki",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Tomura Shigaraki",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Dabi",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Himiko Toga",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "All For One",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Stain",
+    "anime": "My Hero Academia"
+  },
+  {
+    "nombre": "Naruto Uzumaki",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Sasuke Uchiha",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Sakura Haruno",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Kakashi Hatake",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Itachi Uchiha",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Jiraiya",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Tsunade",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Orochimaru",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Minato Namikaze",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Gaara",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Rock Lee",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Neji Hyuga",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Hinata Hyuga",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Shikamaru Nara",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Choji Akimichi",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Ino Yamanaka",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Kiba Inuzuka",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Shino Aburame",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Might Guy",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Madara Uchiha",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Obito Uchiha",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Nagato (Pain)",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Konan",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Kisame Hoshigaki",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Deidara",
+    "anime": "Naruto"
+  },
+  {
+    "nombre": "Goku",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Vegeta",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Gohan",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Piccolo",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Trunks del Futuro",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Krillin",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Bulma",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Maestro Roshi",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Yamcha",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Tien Shinhan",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Chaoz",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Chi-Chi",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Videl",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Goten",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Trunks",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Frieza",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Cell",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Majin Buu",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Beerus",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Whis",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Broly",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Jiren",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Hit",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Zamasu",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Goku Black",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Androide 17",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Androide 18",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Androide 16",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Bardock",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Raditz",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Nappa",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Ginyu",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Mr. Satan",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Dende",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Pan",
+    "anime": "Dragon Ball"
+  },
+  {
+    "nombre": "Yosuke Shibazaki (Ojisan)",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Takafumi Takaoka",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Sumika Fujimiya",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Sui (Elfa)",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Mabel Rayveil",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Alicia Edelsia",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Edgar",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Raiga",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Sawae",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Golem",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Jefe de los Orcos",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Dragón de Hielo",
+    "anime": "Isekai Ojisan"
+  },
+  {
+    "nombre": "Shoyo Hinata",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Tobio Kageyama",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Kei Tsukishima",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Tadashi Yamaguchi",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Yu Nishinoya",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Ryunosuke Tanaka",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Daichi Sawamura",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Koshi Sugawara",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Asahi Azumane",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Toru Oikawa",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Hajime Iwaizumi",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Tetsuro Kuroo",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Kenma Kozume",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Kotaro Bokuto",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Wakatoshi Ushijima",
+    "anime": "Haikyu!!"
+  },
+  {
+    "nombre": "Monkey D. Luffy",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Roronoa Zoro",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Nami",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Usopp",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Sanji",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Tony Tony Chopper",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Nico Robin",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Franky",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Brook",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Jinbe",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Shanks",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Portgas D. Ace",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Sabo",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Trafalgar Law",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Eustass Kid",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Boa Hancock",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Dracule Mihawk",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Barbanegra (Marshall D. Teach)",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Barbablanca (Edward Newgate)",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Kaido",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Big Mom (Charlotte Linlin)",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Donquixote Doflamingo",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Crocodile",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Buggy",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Akainu (Sakazuki)",
+    "anime": "One Piece"
+  },
+  {
+    "nombre": "Jonathan Joestar",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Dio Brando",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Joseph Joestar",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Caesar Zeppeli",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Lisa Lisa",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Kars",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Jotaro Kujo",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Noriaki Kakyoin",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Jean Pierre Polnareff",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Muhammad Avdol",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Iggy",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Josuke Higashikata",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Okuyasu Nijimura",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Koichi Hirose",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Rohan Kishibe",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Yoshikage Kira",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Giorno Giovanna",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Bruno Bucciarati",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Guido Mista",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Narancia Ghirga",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Pannacotta Fugo",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Leone Abbacchio",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Diavolo",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Jolyne Cujoh",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Enrico Pucci",
+    "anime": "JoJo's Bizarre Adventure"
+  },
+  {
+    "nombre": "Ichigo Kurosaki",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Rukia Kuchiki",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Orihime Inoue",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Uryu Ishida",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Yasutora Sado (Chad)",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Renji Abarai",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Byakuya Kuchiki",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Toshiro Hitsugaya",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Kenpachi Zaraki",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Kisuke Urahara",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Yoruichi Shihoin",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Sosuke Aizen",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Ulquiorra Cifer",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Grimmjow Jaegerjaquez",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Gin Ichimaru",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Shunsui Kyoraku",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Genryusai Shigekuni Yamamoto",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Mayuri Kurotsuchi",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Retsu Unohana",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Soi Fon",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Rangiku Matsumoto",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Shinji Hirako",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Yhwach",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Nelliel Tu Odelschwanck",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Ikkaku Madarame",
+    "anime": "Bleach"
+  },
+  {
+    "nombre": "Denji",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Makima",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Aki Hayakawa",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Power",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Pochita",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Himeno",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Kobeni Higashiyama",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Kishibe",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Reze",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Angel Devil",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Beam",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Arai",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Quanxi",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Katana Man",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Asa Mitaka",
+    "anime": "Chainsaw Man"
+  },
+  {
+    "nombre": "Yuji Itadori",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Megumi Fushiguro",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Nobara Kugisaki",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Satoru Gojo",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Ryomen Sukuna",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Kento Nanami",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Yuta Okkotsu",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Maki Zenin",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Toge Inumaki",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Panda",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Suguru Geto",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Mahito",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Jogo",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Hanami",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Choso",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Toji Fushiguro",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Aoi Todo",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Mei Mei",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Shoko Ieiri",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Masamichi Yaga",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Kasumi Miwa",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Kokichi Muta (Mechamaru)",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Naobito Zenin",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Yuki Tsukumo",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Kenjaku",
+    "anime": "Jujutsu Kaisen"
+  },
+  {
+    "nombre": "Chihiro Ogino (El viaje de Chihiro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Haku (El viaje de Chihiro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Sin Cara / Kaonashi (El viaje de Chihiro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Yubaba (El viaje de Chihiro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Totoro (Mi vecino Totoro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Satsuki Kusakabe (Mi vecino Totoro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Mei Kusakabe (Mi vecino Totoro)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Howl (El castillo ambulante)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Sophie Hatter (El castillo ambulante)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Calcifer (El castillo ambulante)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "San (La princesa Mononoke)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Ashitaka (La princesa Mononoke)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Lady Eboshi (La princesa Mononoke)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Kiki (Nicky, la aprendiz de bruja)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Jiji (Nicky, la aprendiz de bruja)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Ponyo (Ponyo en el acantilado)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Sosuke (Ponyo en el acantilado)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Nausicaä (Nausicaä del Valle del Viento)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Sheeta (El castillo en el cielo)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Pazu (El castillo en el cielo)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Porco Rosso (Porco Rosso)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Arrietty (Arrietty y el mundo de los diminutos)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Seita Yokokawa (La tumba de las luciérnagas)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Setsuko Yokokawa (La tumba de las luciérnagas)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Shizuku Tsukishima (Susurros del corazón)",
+    "anime": "Studio Ghibli"
+  },
+  {
+    "nombre": "Loid Forger (Twilight)",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Yor Forger (Thorn Princess)",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Anya Forger",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Bond Forger",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Yuri Briar",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Franky Franklin",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Sylvia Sherwood (Handler)",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Damian Desmond",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Becky Blackbell",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Henry Henderson",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Fiona Frost (Nightfall)",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Donovan Desmond",
+    "anime": "Spy x Family"
+  },
+  {
+    "nombre": "Edward Elric",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Alphonse Elric",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Winry Rockbell",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Roy Mustang",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Riza Hawkeye",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Maes Hughes",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Alex Louis Armstrong",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Olivier Mira Armstrong",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Scar",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Ling Yao",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Lan Fan",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Izumi Curtis",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Van Hohenheim",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Father",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Lust",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Gluttony",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Envy",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Greed",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Wrath (King Bradley)",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Sloth",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Pride (Selim Bradley)",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Mei Chang",
+    "anime": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "nombre": "Eren Yeager",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Mikasa Ackerman",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Armin Arlert",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Levi Ackerman",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Erwin Smith",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Hange Zoë",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Reiner Braun",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Bertolt Hoover",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Annie Leonhart",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Zeke Yeager",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Historia Reiss",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Ymir",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Jean Kirstein",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Connie Springer",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Sasha Braus",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Floch Forster",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Pieck Finger",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Porco Galliard",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Falco Grice",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Gabi Braun",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Kenny Ackerman",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Grisha Yeager",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Ymir Fritz",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Dot Pixis",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Nile Dok",
+    "anime": "Attack on Titan"
+  },
+  {
+    "nombre": "Sung Jinwoo",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Cha Hae-In",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Yoo Jinho",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Sung Jinah",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Go Gunhee",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Woo Jinchul",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Choi Jong-In",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Baek Yoonho",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Lim Tae-Gyu",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Min Byung-Gyu",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Thomas Andre",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Liu Zhigang",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Christopher Reed",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Goto Ryuji",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Sung Il-Hwan",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Igris",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Beru",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Iron",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Tank",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Kaisel",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Ashborn",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Antares",
+    "anime": "Solo Leveling"
+  },
+  {
+    "nombre": "Yoichi Isagi",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Meguru Bachira",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Rensuke Kunigami",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Hyoma Chigiri",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Rin Itoshi",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Seishiro Nagi",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Reo Mikage",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Shoei Baro",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Sae Itoshi",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Jinpachi Ego",
+    "anime": "Blue Lock"
+  },
+  {
+    "nombre": "Tsubasa Ozora (Oliver Atom)",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Kojiro Hyuga (Mark Lenders)",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Genzo Wakabayashi (Benji Price)",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Taro Misaki (Tom Baker)",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Jun Misugi (Julian Ross)",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Hikaru Matsuyama",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Ryo Ishizaki",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Ken Wakashimazu",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Karl Heinz Schneider",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Juan Diaz",
+    "anime": "Captain Tsubasa"
+  },
+  {
+    "nombre": "Mamoru Endou (Mark Evans)",
+    "anime": "Inazuma Eleven"
+  },
+  {
+    "nombre": "Shuya Goenji (Axel Blaze)",
+    "anime": "Inazuma Eleven"
+  },
+  {
+    "nombre": "Yuto Kido (Jude Sharp)",
+    "anime": "Inazuma Eleven"
+  },
+  {
+    "nombre": "Ichirota Kazemaru (Nathan Swift)",
+    "anime": "Inazuma Eleven"
+  },
+  {
+    "nombre": "Shirou Fubuki (Shawn Froste)",
+    "anime": "Inazuma Eleven"
+  },
+  {
+    "nombre": "Ashito Aoi",
+    "anime": "Ao Ashi"
+  },
+  {
+    "nombre": "Eisaku Otomo",
+    "anime": "Ao Ashi"
+  },
+  {
+    "nombre": "Keiji Togashi",
+    "anime": "Ao Ashi"
+  },
+  {
+    "nombre": "Haruhisa Kuribayashi",
+    "anime": "Ao Ashi"
+  },
+  {
+    "nombre": "Tatsuya Fukuda",
+    "anime": "Ao Ashi"
+  },
+  {
+    "nombre": "Frieren",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Fern",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Stark",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Himmel",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Heiter",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Eisen",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Sein",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Flamme",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Serie",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Aura",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Übel",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Denken",
+    "anime": "Frieren: Beyond Journey's End"
+  },
+  {
+    "nombre": "Thorfinn",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Askeladd",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Canute",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Thorkell",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Thors",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Bjorn",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Einar",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Arnheid",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Snake",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Ketil",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Floki",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Leif Erikson",
+    "anime": "Vinland Saga"
+  },
+  {
+    "nombre": "Guts",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Griffith",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Casca",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Judeau",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Pippin",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Corkus",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Rickert",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Skull Knight",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Zodd",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Puck",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Farnese",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Schierke",
+    "anime": "Berserk"
+  },
+  {
+    "nombre": "Spike Spiegel",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Jet Black",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Faye Valentine",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Edward Wong Hau Pepelu Tivrusky IV",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Ein",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Vicious",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Julia",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Gren",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Lin",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Punch",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Judy",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Laughing Bull",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Andy Von de Oniyate",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Mad Pierrot",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Vincent Volaju",
+    "anime": "Cowboy Bebop"
+  },
+  {
+    "nombre": "Shinji Ikari",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Asuka Langley Soryu",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Rei Ayanami",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Misato Katsuragi",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Kaworu Nagisa",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Gendo Ikari",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Ritsuko Akagi",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Ryoji Kaji",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Toji Suzuhara",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Kensuke Aida",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Maya Ibuki",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Yui Ikari",
+    "anime": "Neon Genesis Evangelion"
+  },
+  {
+    "nombre": "Subaru Natsuki",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Emilia",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Rem",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Ram",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Beatrice",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Puck",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Roswaal L. Mathers",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Otto Suwen",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Garfiel Tinsel",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Echidna",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Reinhard van Astrea",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Felt",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Crusch Karsten",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Felix Argyle",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Wilhelm van Astrea",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Anastasia Hoshin",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Julius Juukulius",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Priscilla Barielle",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Petelgeuse Romanée-Conti",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Elsa Granhiert",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Satella",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Regulus Corneas",
+    "anime": "Re:Zero − Starting Life in Another World"
+  },
+  {
+    "nombre": "Light Yagami",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "L Lawliet",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Ryuk",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Misa Amane",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Near",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Mello",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Soichiro Yagami",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Rem (Shinigami)",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Teru Mikami",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Kiyomi Takada",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Touta Matsuda",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Shuichi Aizawa",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Hideki Ide",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Kanzo Mogi",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Watari",
+    "anime": "Death Note"
+  },
+  {
+    "nombre": "Gon Freecss",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Killua Zoldyck",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Kurapika",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Leorio Paradinight",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Hisoka Morow",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Chrollo Lucilfer",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Meruem",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Neferpitou",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Isaac Netero",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Biscuit Krueger",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Illumi Zoldyck",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Feitan Portor",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Machi Komacine",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Shizuku Murasaki",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Nobunaga Hazama",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Uvogin",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Komugi",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Shaiapouf",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Menthuthuyoupi",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Kite",
+    "anime": "Hunter x Hunter"
+  },
+  {
+    "nombre": "Lelouch vi Britannia",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Suzaku Kururugi",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "C.C.",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Kallen Stadtfeld",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Nunnally vi Britannia",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Shirley Fenette",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Milly Ashford",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Rivalz Cardemonde",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Nina Einstein",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Rolo Lamperouge",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Jeremiah Gottwald",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Cornelia li Britannia",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Euphemia li Britannia",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Schneizel el Britannia",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Charles zi Britannia",
+    "anime": "Code Geass"
+  },
+  {
+    "nombre": "Rintaro Okabe",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Kurisu Makise",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Mayuri Shiina",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Itaru Hashida (Daru)",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Suzuha Amane",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Moeka Kiryu",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Luka Urushibara",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Faris NyanNyan",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Maho Hiyajo",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Yugo Tennouji",
+    "anime": "Steins;Gate"
+  },
+  {
+    "nombre": "Ken Kaneki",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Touka Kirishima",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Hideyoshi Nagachika",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Rize Kamishiro",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Shuu Tsukiyama",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Juuzou Suzuya",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Kotaro Amon",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Kishou Arima",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Eto Yoshimura",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Nishiki Nishio",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Hinami Fueguchi",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Uta",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Ayato Kirishima",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Kuzen Yoshimura",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Akira Mado",
+    "anime": "Tokyo Ghoul"
+  },
+  {
+    "nombre": "Shigeo Kageyama (Mob)",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Arataka Reigen",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Dimple (Ekubo)",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Ritsu Kageyama",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Teruki Hanazawa",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Sho Suzuki",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Toichiro Suzuki",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Tome Kurata",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Tsubomi Takane",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Musashi Goda",
+    "anime": "Mob Psycho 100"
+  },
+  {
+    "nombre": "Kirito (Kazuto Kirigaya)",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Asuna Yuuki",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Leafa (Suguha Kirigaya)",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Sinon (Shino Asada)",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Klein",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Agil",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Lisbeth",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Silica",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Yui",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Eugeo",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Alice Zuberg",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Akihiko Kayaba",
+    "anime": "Sword Art Online"
+  },
+  {
+    "nombre": "Natsu Dragneel",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Lucy Heartfilia",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Happy",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Gray Fullbuster",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Erza Scarlet",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Wendy Marvell",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Carla",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Gajeel Redfox",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Juvia Lockser",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Laxus Dreyar",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Mirajane Strauss",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Makarov Dreyar",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Zeref Dragneel",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Acnologia",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Jellal Fernandes",
+    "anime": "Fairy Tail"
+  },
+  {
+    "nombre": "Asta",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Yuno",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Noelle Silva",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Yami Sukehiro",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Luck Voltia",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Magna Swing",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Vanessa Enoteca",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Charmy Pappitson",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Finral Roulacase",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Gauche Adlai",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Grey",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Gordon Agrippa",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Zora Ideale",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Mereoleona Vermillion",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Julius Novachrono",
+    "anime": "Black Clover"
+  },
+  {
+    "nombre": "Senku Ishigami",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Taiju Oki",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Yuzuriha Ogawa",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Tsukasa Shishio",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Kohaku",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Chrome",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Suika",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Gen Asagiri",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Kinro",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Ginro",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Kaseki",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Ryusui Nanami",
+    "anime": "Dr. Stone"
+  },
+  {
+    "nombre": "Gintoki Sakata",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Shinpachi Shimura",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Kagura",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Sadaharu",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Toshiro Hijikata",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Isao Kondo",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Sougo Okita",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Kotaro Katsura",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Elizabeth",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Shinsuke Takasugi",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Kamui",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Tatsuma Sakamoto",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Tae Shimura",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Ayame Sarutobi",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Tsukuyo",
+    "anime": "Gintama"
+  },
+  {
+    "nombre": "Yusuke Urameshi",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Kazuma Kuwabara",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Kurama",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Hiei",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Botan",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Koenma",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Genkai",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Keiko Yukimura",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Younger Toguro",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Shinobu Sensui",
+    "anime": "Yu Yu Hakusho"
+  },
+  {
+    "nombre": "Hanamichi Sakuragi",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Kaede Rukawa",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Takenori Akagi",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Hisashi Mitsui",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Ryota Miyagi",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Mitsuyoshi Anzai",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Haruko Akagi",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Akira Sendoh",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Shinichi Maki",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Kiminobu Kogure",
+    "anime": "Slam Dunk"
+  },
+  {
+    "nombre": "Tetsuya Kuroko",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Taiga Kagami",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Seijuro Akashi",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Daiki Aomine",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Ryota Kise",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Shintaro Midorima",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Atsushi Murasakibara",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Satsuki Momoi",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Teppei Kiyoshi",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Junpei Hyuga",
+    "anime": "Kuroko no Basket"
+  },
+  {
+    "nombre": "Ippo Makunouchi",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Mamoru Takamura",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Masaru Aoki",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Tatsuya Kimura",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Genji Kamogawa",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Ichiro Miyata",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Ryo Mashiba",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Takeshi Sendo",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Eiji Date",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Alexander Volg Zangief",
+    "anime": "Hajime no Ippo"
+  },
+  {
+    "nombre": "Seiya de Pegaso",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Shiryu de Dragón",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Hyoga de Cisne",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Shun de Andrómeda",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Ikki de Fénix",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Saori Kido (Atenea)",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Mu de Aries",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Saga de Géminis",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Shaka de Virgo",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Camus de Acuario",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Milo de Escorpio",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Aiolos de Sagitario",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Aiolia de Leo",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Dokho de Libra",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Shura de Capricornio",
+    "anime": "Saint Seiya"
+  },
+  {
+    "nombre": "Ash Ketchum",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Pikachu",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Misty",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Brock",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Jessie",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "James",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Meowth",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Gary Oak",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Profesor Oak",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Cynthia",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Serena",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Dawn",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "May",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Lillie",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Leon",
+    "anime": "Pokémon"
+  },
+  {
+    "nombre": "Tai Kamiya",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Matt Ishida",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Sora Takenouchi",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Izzy Izumi",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Mimi Tachikawa",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Joe Kido",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "T.K. Takaishi",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Kari Kamiya",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Agumon",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Gabumon",
+    "anime": "Digimon Adventure"
+  },
+  {
+    "nombre": "Yugi Muto",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Yami Yugi (Atem)",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Seto Kaiba",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Joey Wheeler",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Tristan Taylor",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Tea Gardner",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Maximillion Pegasus",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Marik Ishtar",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Ryou Bakura",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Mai Valentine",
+    "anime": "Yu-Gi-Oh!"
+  },
+  {
+    "nombre": "Usagi Tsukino (Sailor Moon)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Ami Mizuno (Sailor Mercury)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Rei Hino (Sailor Mars)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Makoto Kino (Sailor Jupiter)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Minako Aino (Sailor Venus)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Mamoru Chiba (Tuxedo Mask)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Chibiusa",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Luna",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Artemis",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Haruka Tenoh (Sailor Uranus)",
+    "anime": "Sailor Moon"
+  },
+  {
+    "nombre": "Kenzo Tenma",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Johan Liebert",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Anna Liebert (Nina Fortner)",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Heinrich Lunge",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Wolfgang Grimmer",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Dieter",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Eva Heinemann",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Roberto",
+    "anime": "Monster"
+  },
+  {
+    "nombre": "Akane Tsunemori",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Shinya Kogami",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Shogo Makishima",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Nobuchika Ginoza",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Tomomi Masaoka",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Yayoi Kunizuka",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Shion Karanomori",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Shuusei Kagari",
+    "anime": "Psycho-Pass"
+  },
+  {
+    "nombre": "Shirou Emiya",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Saber (Artoria Pendragon)",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Rin Tohsaka",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Archer (EMIYA)",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Sakura Matou",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Gilgamesh",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Illyasviel von Einzbern",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Kirei Kotomine",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Lancer (Cú Chulainn)",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Rider (Medusa)",
+    "anime": "Fate/stay night"
+  },
+  {
+    "nombre": "Simon",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Kamina",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Yoko Littner",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Nia Teppelin",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Viral",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Rossiu Adai",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Kittan Bachika",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Lordgenome",
+    "anime": "Tengen Toppa Gurren Lagann"
+  },
+  {
+    "nombre": "Ryuko Matoi",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Satsuki Kiryuin",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Mako Mankanshoku",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Senketsu",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Ragyo Kiryuin",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Nui Harime",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Nonon Jakuzure",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Ira Gamagoori",
+    "anime": "Kill la Kill"
+  },
+  {
+    "nombre": "Mugen",
+    "anime": "Samurai Champloo"
+  },
+  {
+    "nombre": "Jin",
+    "anime": "Samurai Champloo"
+  },
+  {
+    "nombre": "Fuu Kasumi",
+    "anime": "Samurai Champloo"
+  },
+  {
+    "nombre": "Kariya Kagetoki",
+    "anime": "Samurai Champloo"
+  },
+  {
+    "nombre": "Violet Evergarden",
+    "anime": "Violet Evergarden"
+  },
+  {
+    "nombre": "Gilbert Bougainvillea",
+    "anime": "Violet Evergarden"
+  },
+  {
+    "nombre": "Claudia Hodgins",
+    "anime": "Violet Evergarden"
+  },
+  {
+    "nombre": "Cattleya Baudelaire",
+    "anime": "Violet Evergarden"
+  },
+  {
+    "nombre": "Benedict Blue",
+    "anime": "Violet Evergarden"
+  },
+  {
+    "nombre": "Erica Brown",
+    "anime": "Violet Evergarden"
+  },
+  {
+    "nombre": "Kazuma Sato",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Aqua",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Megumin",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Darkness (Lalatina)",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Wiz",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Yunyun",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Chris",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Vanir",
+    "anime": "KonoSuba"
+  },
+  {
+    "nombre": "Ainz Ooal Gown",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Albedo",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Shalltear Bloodfallen",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Demiurge",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Cocytus",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Aura Bella Fiora",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Mare Bello Fiore",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Sebas Tian",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Narberal Gamma",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Gazef Stronoff",
+    "anime": "Overlord"
+  },
+  {
+    "nombre": "Rudeus Greyrat",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Eris Boreas Greyrat",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Roxy Migurdia",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Sylphiette",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Paul Greyrat",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Zenith Greyrat",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Ghislaine Dedoldia",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Ruijerd Superdia",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Orsted",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Hitogami",
+    "anime": "Mushoku Tensei"
+  },
+  {
+    "nombre": "Kaguya Shinomiya",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Miyuki Shirogane",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Chika Fujiwara",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Yu Ishigami",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Miko Iino",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Ai Hayasaka",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Nagisa Kashiwagi",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Kei Shirogane",
+    "anime": "Kaguya-sama: Love Is War"
+  },
+  {
+    "nombre": "Ai Hoshino",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Aquamarine Hoshino",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Ruby Hoshino",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Kana Arima",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Akane Kurokawa",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "MEM-cho",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Miyako Saitou",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Goro Amamiya",
+    "anime": "Oshi no Ko"
+  },
+  {
+    "nombre": "Hitori Gotoh (Bocchi)",
+    "anime": "Bocchi the Rock!"
+  },
+  {
+    "nombre": "Nijika Ijichi",
+    "anime": "Bocchi the Rock!"
+  },
+  {
+    "nombre": "Ryo Yamada",
+    "anime": "Bocchi the Rock!"
+  },
+  {
+    "nombre": "Ikuyo Kita",
+    "anime": "Bocchi the Rock!"
+  },
+  {
+    "nombre": "Seika Ijichi",
+    "anime": "Bocchi the Rock!"
+  },
+  {
+    "nombre": "PA-san",
+    "anime": "Bocchi the Rock!"
+  },
+  {
+    "nombre": "Momo Ayase",
+    "anime": "Dandadan"
+  },
+  {
+    "nombre": "Ken Takakura (Okarun)",
+    "anime": "Dandadan"
+  },
+  {
+    "nombre": "Seiko Ayase",
+    "anime": "Dandadan"
+  },
+  {
+    "nombre": "Turbo Granny",
+    "anime": "Dandadan"
+  },
+  {
+    "nombre": "Aira Shiratori",
+    "anime": "Dandadan"
+  },
+  {
+    "nombre": "Jin Enjoji (Jiji)",
+    "anime": "Dandadan"
+  },
+  {
+    "nombre": "Kafka Hibino",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Mina Ashiro",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Reno Ichikawa",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Kikoru Shinomiya",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Soshiro Hoshina",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Isao Shinomiya",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Gen Narumi",
+    "anime": "Kaiju No. 8"
+  },
+  {
+    "nombre": "Kousei Arima",
+    "anime": "Your Lie in April"
+  },
+  {
+    "nombre": "Kaori Miyazono",
+    "anime": "Your Lie in April"
+  },
+  {
+    "nombre": "Tsubaki Sawabe",
+    "anime": "Your Lie in April"
+  },
+  {
+    "nombre": "Ryota Watari",
+    "anime": "Your Lie in April"
+  },
+  {
+    "nombre": "Tomoya Okazaki",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Nagisa Furukawa",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Kyou Fujibayashi",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Kotomi Ichinose",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Tomoyo Sakagami",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Fuko Ibuki",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Youhei Sunohara",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Ushio Okazaki",
+    "anime": "Clannad"
+  },
+  {
+    "nombre": "Tohru Honda",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Kyo Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Yuki Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Shigure Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Akito Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Hatsuharu Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Momiji Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Kagura Sohma",
+    "anime": "Fruits Basket"
+  },
+  {
+    "nombre": "Emma",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Norman",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Ray",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Isabella",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Krone",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Don",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Gilda",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Phil",
+    "anime": "The Promised Neverland"
+  },
+  {
+    "nombre": "Riko",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Reg",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Nanachi",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Mitty",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Ozen",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Bondrewd",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Lyza",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Faputa",
+    "anime": "Made in Abyss"
+  },
+  {
+    "nombre": "Takemichi Hanagaki",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Manjiro Sano (Mikey)",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Ken Ryuguji (Draken)",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Hinata Tachibana",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Naoto Tachibana",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Chifuyu Matsuno",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Keisuke Baji",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Takashi Mitsuya",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Tetta Kisaki",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Kazutora Hanemiya",
+    "anime": "Tokyo Revengers"
+  },
+  {
+    "nombre": "Rin Okumura",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Yukio Okumura",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Shiemi Moriyama",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Ryuji Suguro",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Izumo Kamiki",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Shura Kirigakure",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Mephisto Pheles",
+    "anime": "Blue Exorcist"
+  },
+  {
+    "nombre": "Maka Albarn",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Soul Eater Evans",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Black Star",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Tsubaki Nakatsukasa",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Death the Kid",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Liz Thompson",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Patty Thompson",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Lord Death",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Franken Stein",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Crona",
+    "anime": "Soul Eater"
+  },
+  {
+    "nombre": "Shinra Kusakabe",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Arthur Boyle",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Akitaru Obi",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Takehisa Hinawa",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Maki Oze",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Iris",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Tamaki Kotatsu",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Benimaru Shinmon",
+    "anime": "Fire Force"
+  },
+  {
+    "nombre": "Alucard",
+    "anime": "Hellsing"
+  },
+  {
+    "nombre": "Integra Hellsing",
+    "anime": "Hellsing"
+  },
+  {
+    "nombre": "Seras Victoria",
+    "anime": "Hellsing"
+  },
+  {
+    "nombre": "Alexander Anderson",
+    "anime": "Hellsing"
+  },
+  {
+    "nombre": "Walter C. Dornez",
+    "anime": "Hellsing"
+  },
+  {
+    "nombre": "The Major",
+    "anime": "Hellsing"
+  },
+  {
+    "nombre": "Shotaro Kaneda",
+    "anime": "Akira"
+  },
+  {
+    "nombre": "Tetsuo Shima",
+    "anime": "Akira"
+  },
+  {
+    "nombre": "Kei",
+    "anime": "Akira"
+  },
+  {
+    "nombre": "Coronel Shikishima",
+    "anime": "Akira"
+  },
+  {
+    "nombre": "Akira",
+    "anime": "Akira"
+  },
+  {
+    "nombre": "Vash the Stampede",
+    "anime": "Trigun"
+  },
+  {
+    "nombre": "Nicholas D. Wolfwood",
+    "anime": "Trigun"
+  },
+  {
+    "nombre": "Meryl Stryfe",
+    "anime": "Trigun"
+  },
+  {
+    "nombre": "Milly Thompson",
+    "anime": "Trigun"
+  },
+  {
+    "nombre": "Millions Knives",
+    "anime": "Trigun"
+  },
+  {
+    "nombre": "Sousuke Sagara",
+    "anime": "Full Metal Panic!"
+  },
+  {
+    "nombre": "Kaname Chidori",
+    "anime": "Full Metal Panic!"
+  },
+  {
+    "nombre": "Teletha Testarossa",
+    "anime": "Full Metal Panic!"
+  },
+  {
+    "nombre": "Kurz Weber",
+    "anime": "Full Metal Panic!"
+  },
+  {
+    "nombre": "Melissa Mao",
+    "anime": "Full Metal Panic!"
+  },
+  {
+    "nombre": "Sora",
+    "anime": "No Game No Life"
+  },
+  {
+    "nombre": "Shiro",
+    "anime": "No Game No Life"
+  },
+  {
+    "nombre": "Stephanie Dola",
+    "anime": "No Game No Life"
+  },
+  {
+    "nombre": "Jibril",
+    "anime": "No Game No Life"
+  },
+  {
+    "nombre": "Tet",
+    "anime": "No Game No Life"
+  },
+  {
+    "nombre": "Meliodas",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Elizabeth Liones",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Hawk",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Diane",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Ban",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "King",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Gowther",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Merlin",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Escanor",
+    "anime": "The Seven Deadly Sins"
+  },
+  {
+    "nombre": "Koro-sensei",
+    "anime": "Assassination Classroom"
+  },
+  {
+    "nombre": "Nagisa Shiota",
+    "anime": "Assassination Classroom"
+  },
+  {
+    "nombre": "Karma Akabane",
+    "anime": "Assassination Classroom"
+  },
+  {
+    "nombre": "Kaede Kayano",
+    "anime": "Assassination Classroom"
+  },
+  {
+    "nombre": "Tadaomi Karasuma",
+    "anime": "Assassination Classroom"
+  },
+  {
+    "nombre": "Irina Jelavic",
+    "anime": "Assassination Classroom"
+  },
+  {
+    "nombre": "Taiga Aisaka",
+    "anime": "Toradora!"
+  },
+  {
+    "nombre": "Ryuji Takasu",
+    "anime": "Toradora!"
+  },
+  {
+    "nombre": "Minori Kushieda",
+    "anime": "Toradora!"
+  },
+  {
+    "nombre": "Yusaku Kitamura",
+    "anime": "Toradora!"
+  },
+  {
+    "nombre": "Ami Kawashima",
+    "anime": "Toradora!"
+  },
+  {
+    "nombre": "Kyoko Hori",
+    "anime": "Horimiya"
+  },
+  {
+    "nombre": "Izumi Miyamura",
+    "anime": "Horimiya"
+  },
+  {
+    "nombre": "Toru Ishikawa",
+    "anime": "Horimiya"
+  },
+  {
+    "nombre": "Yuki Yoshikawa",
+    "anime": "Horimiya"
+  },
+  {
+    "nombre": "Kakeru Sengoku",
+    "anime": "Horimiya"
+  },
+  {
+    "nombre": "Remi Ayasaki",
+    "anime": "Horimiya"
+  },
+  {
+    "nombre": "Toa Tokuchi",
+    "anime": "One Outs"
+  },
+  {
+    "nombre": "Decim",
+    "anime": "Death Parade"
+  },
+  {
+    "nombre": "Chiyuki",
+    "anime": "Death Parade"
+  },
+  {
+    "nombre": "Nona",
+    "anime": "Death Parade"
+  },
+  {
+    "nombre": "Ginti",
+    "anime": "Death Parade"
+  },
+  {
+    "nombre": "Shinichi Izumi",
+    "anime": "Parasyte"
+  },
+  {
+    "nombre": "Migi",
+    "anime": "Parasyte"
+  },
+  {
+    "nombre": "Satomi Murano",
+    "anime": "Parasyte"
+  },
+  {
+    "nombre": "Reiko Tamura",
+    "anime": "Parasyte"
+  },
+  {
+    "nombre": "Gotou",
+    "anime": "Parasyte"
+  }
+]

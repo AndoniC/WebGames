@@ -11,8 +11,8 @@
   display: flex;
   align-items: center;
   gap: 20px;
-  padding: 8px 15px;
-  background: #1a2634;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #1a2634 0%, #1e2d3d 100%);
   border-bottom: 2px solid #2a3a4a;
 }
 
@@ -20,39 +20,51 @@
   color: #8899a6;
   font-weight: 600;
   font-size: 14px;
-  transition: color 0.2s;
+  transition: all 0.2s;
   white-space: nowrap;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
 }
 
 .back-link:hover {
-  color: #e0e0e0;
+  color: #e6edf3;
+  background: rgba(255, 255, 255, 0.08);
 }
 
 /* Tabs */
 .tabs {
   display: flex;
-  gap: 6px;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 3px;
+  border-radius: 10px;
 }
 
 .tab-btn {
-  padding: 8px 22px;
+  padding: 8px 24px;
   font-weight: 600;
   font-size: 14px;
   border: none;
-  background: #2a3a4a;
+  background: transparent;
   color: #8899a6;
   cursor: pointer;
-  border-radius: 6px 6px 0 0;
-  transition: all 0.2s;
+  border-radius: 8px;
+  transition: all 0.25s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .tab-btn:hover {
-  background: #3a4a5a;
+  color: #c9d1d9;
+  background: rgba(255, 255, 255, 0.06);
 }
 
 .tab-btn.active {
   background: #007bff;
   color: white;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.35);
 }
 
 /* Tab content */
@@ -72,89 +84,141 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   margin: 10px 15px;
-  background: #ffffff;
-  padding: 10px 15px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  padding: 10px 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 .toolbar button,
 .toolbar label.btn-link {
   padding: 8px 16px;
   border: none;
-  background: #28a745;
   color: white;
   font-weight: 600;
-  font-size: 14px;
-  border-radius: 5px;
+  font-size: 13px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: all 0.2s ease;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  position: relative;
+  overflow: hidden;
 }
 
-.toolbar button.blue,
-.toolbar label.btn-link.blue {
-  background: #007bff;
+.toolbar button::after,
+.toolbar label.btn-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, transparent 50%);
+  pointer-events: none;
 }
 
-.toolbar button.amber {
-  background: #ff9800;
+.tb-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.tb-sep {
+  width: 1px;
+  height: 28px;
+  background: #dee2e6;
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+.tb-default,
+.toolbar label.btn-link {
+  background: linear-gradient(135deg, #495057, #343a40);
   color: #fff;
 }
 
-.toolbar button.purple {
-  background: #6f42c1;
+.tb-blue {
+  background: linear-gradient(135deg, #2196f3, #1976d2);
 }
 
-.toolbar button.red {
-  background: #dc3545;
-  color: #fff;
+.tb-amber {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+}
+
+.tb-teal {
+  background: linear-gradient(135deg, #26a69a, #00897b);
+}
+
+.tb-purple {
+  background: linear-gradient(135deg, #7c4dff, #651fff);
+}
+
+.tb-red {
+  background: linear-gradient(135deg, #ef5350, #d32f2f);
 }
 
 .toolbar button:hover,
 .toolbar label.btn-link:hover {
-  filter: brightness(0.9);
+  filter: none;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+}
+
+.toolbar button:active,
+.toolbar label.btn-link:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
 }
 
 .badge-info {
   margin-left: auto;
-  font-size: 13px;
-  background: #e9ecef;
-  padding: 5px 12px;
-  border-radius: 12px;
-  font-weight: 600;
+  font-size: 12px;
+  background: linear-gradient(135deg, #e9ecef, #dee2e6);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 700;
   color: #495057;
+  letter-spacing: 0.3px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 /* Direction picker (inline in toolbar) */
 .dir-picker-inline {
   display: inline-flex;
-  gap: 4px;
-  background: rgba(255, 255, 255, 0.98);
-  padding: 2px 4px;
-  border-radius: 6px;
-  border: 1px solid #ced4da;
+  gap: 2px;
+  background: #e9ecef;
+  padding: 3px;
+  border-radius: 8px;
 }
 
 .dir-picker-inline button {
-  padding: 4px 10px !important;
-  border: 1px solid #007bff !important;
-  background: #fff !important;
-  color: #007bff !important;
-  font-weight: bold;
+  padding: 5px 12px !important;
+  border: none !important;
+  background: transparent !important;
+  color: #495057 !important;
+  font-weight: 700;
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: 6px;
   font-size: 13px !important;
-  transition: background 0.1s;
+  transition: all 0.2s;
+  box-shadow: none !important;
+}
+
+.dir-picker-inline button::after {
+  display: none;
 }
 
 .dir-picker-inline button.active {
   background: #007bff !important;
   color: #fff !important;
+  box-shadow: 0 1px 4px rgba(0, 123, 255, 0.3) !important;
+}
+
+.dir-picker-inline button:hover:not(.active) {
+  background: rgba(0, 0, 0, 0.06) !important;
 }
 
 /* Viewport */

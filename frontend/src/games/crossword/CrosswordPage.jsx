@@ -701,7 +701,7 @@ export default function CrosswordPage() {
   }
 
   function getArrowsForCell(data, r, c) {
-    const arrows = [];
+    const infos = [];
     for (let br = 0; br < data.rows; br++) {
       for (let bc = 0; bc < data.cols; bc++) {
         const cell = data.grid[br][bc];
@@ -714,16 +714,41 @@ export default function CrosswordPage() {
           else if (clue.startPos === 'top') tr--;
           else if (clue.startPos === 'bottom') tr++;
           if (tr === r && tc === c && data.grid[tr]?.[tc]?.t === 'w') {
-            const catClass = clue.cat ? ` cat-${clue.cat}` : '';
-            arrows.push(
-              <span key={`arrow-${br}-${bc}-${ci}`} className={`start-arrow pos-${clue.startPos || 'right'}${catClass}`}>
-                {dirArrows[clue.textDir] || '\u27A1'}
-              </span>
-            );
+            infos.push({
+              key: `arrow-${br}-${bc}-${ci}`,
+              pos: clue.startPos || 'right',
+              textDir: clue.textDir,
+              cat: clue.cat,
+            });
           }
         });
       }
     }
+    const groups = {};
+    infos.forEach(info => {
+      if (!groups[info.pos]) groups[info.pos] = [];
+      groups[info.pos].push(info);
+    });
+    const arrows = [];
+    Object.values(groups).forEach(items => {
+      items.forEach((info, idx) => {
+        const catClass = info.cat ? ` cat-${info.cat}` : '';
+        let style;
+        if (items.length > 1) {
+          const pct = ((idx + 1) / (items.length + 1)) * 100;
+          if (info.pos === 'right' || info.pos === 'left') {
+            style = { top: `${pct}%`, transform: 'translateY(-50%)' };
+          } else {
+            style = { left: `${pct}%`, transform: 'translateX(-50%)' };
+          }
+        }
+        arrows.push(
+          <span key={info.key} className={`start-arrow pos-${info.pos}${catClass}`} style={style}>
+            {dirArrows[info.textDir] || '\u27A1'}
+          </span>
+        );
+      });
+    });
     return arrows;
   }
 
@@ -848,24 +873,26 @@ export default function CrosswordPage() {
   return (
     <div className="crossword-page">
       <div className="top-bar">
-        <Link to="/" className="back-link">{'\u2190'} WebGames</Link>
+        <Link to="/" className="back-link">← WebGames</Link>
         <div className="tabs">
-          <button className={`tab-btn ${activeTab === 'juego' ? 'active' : ''}`} onClick={() => setActiveTab('juego')}>Juego</button>
-          <button className={`tab-btn ${activeTab === 'edicion' ? 'active' : ''}`} onClick={() => setActiveTab('edicion')}>Edición</button>
+          <button className={`tab-btn ${activeTab === 'juego' ? 'active' : ''}`} onClick={() => setActiveTab('juego')}>🎮 Juego</button>
+          <button className={`tab-btn ${activeTab === 'edicion' ? 'active' : ''}`} onClick={() => setActiveTab('edicion')}>✏️ Edición</button>
         </div>
       </div>
 
       {/* GAME TAB */}
       <div className={`tab-content ${activeTab === 'juego' ? 'active' : ''}`}>
         <div className="toolbar">
-          <button onClick={loadRandom}>Random</button>
+          <button className="tb-default" onClick={loadRandom}><span className="tb-icon">🎲</span> Random</button>
           <input type="file" id="fileInputGame" accept=".json" style={{ display: 'none' }} onChange={handleLoadFileGame} />
-          <label htmlFor="fileInputGame" className="btn-link">Cargar</label>
-          <button className="blue" onClick={saveGameState}>Guardar Estado</button>
-          <button className="amber" onClick={checkSolution}>Comprobar</button>
-          <button onClick={solveCurrent}>Resolver actual</button>
-          <button onClick={solveAll}>Resolver todo</button>
-          <button className="red" onClick={clearAllGame}>Borrar todo</button>
+          <label htmlFor="fileInputGame" className="btn-link"><span className="tb-icon">📂</span> Cargar</label>
+          <span className="tb-sep" />
+          <button className="tb-blue" onClick={saveGameState}><span className="tb-icon">💾</span> Guardar</button>
+          <button className="tb-amber" onClick={checkSolution}><span className="tb-icon">✅</span> Comprobar</button>
+          <span className="tb-sep" />
+          <button className="tb-teal" onClick={solveCurrent}><span className="tb-icon">💡</span> Resolver actual</button>
+          <button className="tb-teal" onClick={solveAll}><span className="tb-icon">🔮</span> Resolver todo</button>
+          <button className="tb-red" onClick={clearAllGame}><span className="tb-icon">🗑️</span> Borrar todo</button>
           {renderDirPicker('game')}
           <span className="badge-info">Modo: {gameData?.type === 'silabico' ? 'Silábico' : 'Letras'}</span>
         </div>
@@ -875,11 +902,12 @@ export default function CrosswordPage() {
       {/* EDITOR TAB */}
       <div className={`tab-content ${activeTab === 'edicion' ? 'active' : ''}`}>
         <div className="toolbar">
-          <button className="blue" onClick={openNewModal}>Nuevo</button>
+          <button className="tb-blue" onClick={openNewModal}><span className="tb-icon">📝</span> Nuevo</button>
           <input type="file" id="fileInputEditor" accept=".json" style={{ display: 'none' }} onChange={handleLoadFileEditor} />
-          <label htmlFor="fileInputEditor" className="btn-link">Cargar</label>
-          <button className="amber" onClick={saveEditorTemplate}>Guardar JSON</button>
-          <button className="purple" onClick={testCurrentInGame}>Probar en Juego {'\u25B6'}</button>
+          <label htmlFor="fileInputEditor" className="btn-link"><span className="tb-icon">📂</span> Cargar</label>
+          <button className="tb-amber" onClick={saveEditorTemplate}><span className="tb-icon">💾</span> Guardar JSON</button>
+          <span className="tb-sep" />
+          <button className="tb-purple" onClick={testCurrentInGame}><span className="tb-icon">▶️</span> Probar en Juego</button>
           {renderDirPicker('editor')}
           <span className="badge-info">
             Edición: {editorData ? `${editorData.cols}x${editorData.rows}` : ''} ({editorData?.type === 'silabico' ? 'Silábico' : 'Letras'})

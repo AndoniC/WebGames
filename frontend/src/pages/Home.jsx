@@ -24,15 +24,15 @@ const games = [
     description: "Resuelve el cubo Soma en 3D",
     icon: "🧊",
     path: "/soma",
-    available: false,
+    available: true,
   },
   {
     id: "darkstories",
-    title: "Dark Stories",
+    title: "Solvable Stories",
     description: "Historias de misterio con acertijos",
     icon: "🕵️",
     path: "/darkstories",
-    available: false,
+    available: true,
   },
 ];
 

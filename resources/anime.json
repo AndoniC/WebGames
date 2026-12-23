@@ -1,0 +1,90 @@
+{
+  "type": "letras",
+  "rows": 17,
+  "cols": 12,
+  "grid": [
+    [
+      {"t":"b","clues":[
+        {"text":"Héroe que vence de un golpe","startPos":"right","textDir":"h-right","cat":"anime"},
+        {"text":"Cazarrecompensas del Bebop","startPos":"right","textDir":"v-down","cat":"anime"}
+      ]},
+      {"t":"w","v":"S"},{"t":"w","v":"A"},{"t":"w","v":"I"},{"t":"w","v":"T"},{"t":"w","v":"A"},{"t":"w","v":"M"},{"t":"w","v":"A"},
+      {"t":"b","clues":[{"text":"Joven cazador buscando a su padre","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"G"},{"t":"w","v":"O"},{"t":"w","v":"N"}
+    ],
+    [
+      {"t":"b"},{"t":"w","v":"P"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Shinigami sustituto de pelo naranja","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"I"},{"t":"w","v":"C"},{"t":"w","v":"H"},{"t":"w","v":"I"},{"t":"w","v":"G"},{"t":"w","v":"O"},
+      {"t":"b","clues":[{"text":"Portador del Titán de Ataque","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"E"},{"t":"w","v":"R"},{"t":"w","v":"E"},{"t":"w","v":"N"}
+    ],
+    [
+      {"t":"b"},{"t":"w","v":"K"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Arma blanca de hoja larga","startPos":"right","textDir":"h-right"}]},
+      {"t":"w","v":"E"},{"t":"w","v":"S"},{"t":"w","v":"P"},{"t":"w","v":"A"},{"t":"w","v":"D"},{"t":"w","v":"A"},
+      {"t":"b","clues":[{"text":"Espadachín de tres espadas","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"Z"},{"t":"w","v":"O"},{"t":"w","v":"R"},{"t":"w","v":"O"}
+    ],
+    [
+      {"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Ninja que sueña con ser Hokage","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"N"},{"t":"w","v":"A"},{"t":"w","v":"R"},{"t":"w","v":"U"},{"t":"w","v":"T"},{"t":"w","v":"O"},
+      {"t":"b","clues":[{"text":"Satélite natural de la Tierra","startPos":"right","textDir":"h-right"}]},
+      {"t":"w","v":"L"},{"t":"w","v":"U"},{"t":"w","v":"N"},{"t":"w","v":"A"}
+    ],
+    [
+      {"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Ninja médico de Konoha","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"S"},{"t":"w","v":"A"},{"t":"w","v":"K"},{"t":"w","v":"U"},{"t":"w","v":"R"},{"t":"w","v":"A"},
+      {"t":"b","clues":[{"text":"Esencia espiritual del ser","startPos":"right","textDir":"h-right"}]},
+      {"t":"w","v":"A"},{"t":"w","v":"L"},{"t":"w","v":"M"},{"t":"w","v":"A"}
+    ],
+    [
+      {"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Príncipe de los Saiyajin","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"V"},{"t":"w","v":"E"},{"t":"w","v":"G"},{"t":"w","v":"E"},{"t":"w","v":"T"},{"t":"w","v":"A"},
+      {"t":"b","clues":[{"text":"Color del fuego y la pasión","startPos":"right","textDir":"h-right"}]},
+      {"t":"w","v":"R"},{"t":"w","v":"O"},{"t":"w","v":"J"},{"t":"w","v":"O"}
+    ],
+    [
+      {"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Soldado que protege a Eren","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"M"},{"t":"w","v":"I"},{"t":"w","v":"K"},{"t":"w","v":"A"},{"t":"w","v":"S"},{"t":"w","v":"A"},
+      {"t":"b","clues":[{"text":"Guerrero Saiyajin criado en la Tierra","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"G"},{"t":"w","v":"O"},{"t":"w","v":"K"},{"t":"w","v":"U"}
+    ],
+    [
+      {"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Dueño de un cuaderno mortal","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"L"},{"t":"w","v":"I"},{"t":"w","v":"G"},{"t":"w","v":"H"},{"t":"w","v":"T"},
+      {"t":"b"},
+      {"t":"b","clues":[{"text":"Capitán más fuerte de la humanidad","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"L"},{"t":"w","v":"E"},{"t":"w","v":"V"},{"t":"w","v":"I"}
+    ],
+    [
+      {"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"},{"t":"b"}
+    ],
+    [
+      {"t":"b","clues":[{"text":"Futuro rey de los piratas","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"L"},{"t":"w","v":"U"},{"t":"w","v":"F"},{"t":"w","v":"F"},{"t":"w","v":"Y"},
+      {"t":"b"},
+      {"t":"b","clues":[{"text":"Heredero del One For All","startPos":"right","textDir":"h-right","cat":"anime"}]},
+      {"t":"w","v":"D"},{"t":"w","v":"E"},{"t":"w","v":"K"},{"t":"w","v":"U"}
+    ]
+  ]
+}
