@@ -27,5 +27,10 @@ mkdir -p /usr/share/nginx/html
 find /usr/share/nginx/html -mindepth 1 -maxdepth 1 -exec rm -rf {} +
 cp -R dist/. /usr/share/nginx/html/
 
+echo "[frontend] copiando server-info.json"
+if [ -f /app/public/server-info.json ]; then
+    cp /app/public/server-info.json /usr/share/nginx/html/server-info.json
+fi
+
 echo "[frontend] arrancando nginx"
 exec nginx -g 'daemon off;'
