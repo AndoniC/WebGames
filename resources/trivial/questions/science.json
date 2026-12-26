@@ -1,0 +1,118 @@
+{
+  "title": "Ciencia",
+  "questions": [
+    {
+      "question": "¿Cuál es el elemento químico más abundante en el universo?",
+      "answers": [
+        {"text": "Oxígeno"},
+        {"text": "Helio"},
+        {"text": "Hidrógeno", "val": "correct"},
+        {"text": "Carbono"}
+      ],
+      "notes": "El hidrógeno constituye aproximadamente el 75% de la materia bariónica del universo."
+    },
+    {
+      "question": "¿Cuántos huesos tiene el cuerpo humano adulto?",
+      "answers": [
+        {"text": "186"},
+        {"text": "206", "val": "correct"},
+        {"text": "226"},
+        {"text": "196"}
+      ],
+      "notes": "Los bebés nacen con unos 270 huesos, muchos de los cuales se fusionan durante el crecimiento."
+    },
+    {
+      "question": "¿Qué partícula subatómica tiene carga negativa?",
+      "answers": [
+        {"text": "Protón"},
+        {"text": "Neutrón"},
+        {"text": "Electrón", "val": "correct"},
+        {"text": "Fotón"}
+      ]
+    },
+    {
+      "question": "¿Cuál es la velocidad de la luz en el vacío (aproximada)?",
+      "answers": [
+        {"text": "150.000 km/s"},
+        {"text": "300.000 km/s", "val": "correct"},
+        {"text": "500.000 km/s"},
+        {"text": "1.000.000 km/s"}
+      ]
+    },
+    {
+      "question": "¿Qué científico formuló la teoría de la relatividad?",
+      "answers": [
+        {"text": "Isaac Newton"},
+        {"text": "Albert Einstein", "val": "correct"},
+        {"text": "Niels Bohr"},
+        {"text": "Max Planck"}
+      ]
+    },
+    {
+      "question": "¿Cuál es el metal más abundante en la corteza terrestre?",
+      "answers": [
+        {"text": "Hierro"},
+        {"text": "Cobre"},
+        {"text": "Aluminio", "val": "correct"},
+        {"text": "Oro"}
+      ]
+    },
+    {
+      "question": "¿Cuántos cromosomas tiene una célula humana normal?",
+      "answers": [
+        {"text": "23"},
+        {"text": "44"},
+        {"text": "46", "val": "correct"},
+        {"text": "48"}
+      ],
+      "notes": "23 pares de cromosomas. Los gametos (óvulos y espermatozoides) solo tienen 23."
+    },
+    {
+      "question": "¿Qué planeta tiene el día más corto del sistema solar?",
+      "answers": [
+        {"text": "Mercurio"},
+        {"text": "Tierra"},
+        {"text": "Júpiter", "val": "correct"},
+        {"text": "Marte"}
+      ],
+      "notes": "Un día en Júpiter dura apenas 9 horas y 56 minutos."
+    },
+    {
+      "question": "El ADN es un ácido...",
+      "answers": [
+        {"text": "Ribonucleico"},
+        {"text": "Desoxirribonucleico", "val": "correct"},
+        {"text": "Nucleico genérico"},
+        {"text": "Aminoácido"}
+      ]
+    },
+    {
+      "question": "¿Cuál de estos NO es un estado de la materia?",
+      "answers": [
+        {"text": "Plasma"},
+        {"text": "Gas"},
+        {"text": "Energía", "val": "correct"},
+        {"text": "Sólido"}
+      ]
+    },
+    {
+      "question": "¿Qué gas produce la fotosíntesis?",
+      "answers": [
+        {"text": "CO2"},
+        {"text": "Nitrógeno"},
+        {"text": "Oxígeno", "val": "correct"},
+        {"text": "Metano"}
+      ]
+    },
+    {
+      "question": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+      "answers": [
+        {"text": "1 segundo"},
+        {"text": "8 minutos", "val": "correct"},
+        {"text": "1 hora"},
+        {"text": "30 segundos"}
+      ],
+      "notes": "Aproximadamente 8 minutos y 20 segundos, recorriendo unos 150 millones de km."
+    }
+  ]
+}

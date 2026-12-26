@@ -69,7 +69,25 @@ services:
   #     options:
   #       max-size: 50m
 
-  # 4. FRONTEND (React + Nginx)
+  # 4. TRIVIAL SERVER (Node.js + WebSocket)
+  trivial:
+    build:
+      context: ./trivial-server
+      dockerfile: trivial.Dockerfile
+    container_name: webgames-trivial-container
+    image: webgames-trivial-image
+    command: ["sh", "/app/startup.sh"]
+    env_file:
+      - ./trivial-server/.env
+    volumes:
+      - ./trivial-server:/app
+      - ./resources:/resources
+    restart: always
+    logging:
+      options:
+        max-size: 50m
+
+  # 5. FRONTEND (React + Nginx)
   # El codigo fuente se monta como volumen; startup.sh compila y arranca Nginx.
   frontend:
     build:

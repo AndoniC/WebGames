@@ -1,0 +1,152 @@
+{
+  "title": "Cultura General",
+  "questions": [
+    {
+      "question": "¿Qué científico griego salió desnudo a la calle gritando Eureka?",
+      "answers": [
+        {"text": "Pitágoras"},
+        {"text": "Arquímedes", "val": "correct"},
+        {"text": "Hipatia"},
+        {"text": "Tales de Mileto"},
+        {"text": "Platón"}
+      ],
+      "notes": "Salió tras descubrir cómo calcular el volumen de una corona mientras estaba en la bañera."
+    },
+    {
+      "question": "¿Cuál es el país más grande del mundo por superficie?",
+      "answers": [
+        {"text": "China"},
+        {"text": "Estados Unidos"},
+        {"text": "Rusia", "val": "correct"},
+        {"text": "Canadá"},
+        {"text": "India"},
+        {"text": "Mongolia"}
+      ]
+    },
+    {
+      "question": "¿En qué año cayó el Muro de Berlín?",
+      "answers": [
+        {"text": "1987"},
+        {"text": "1989", "val": "correct"},
+        {"text": "1991"},
+        {"text": "1985"}
+      ],
+      "notes": "El muro cayó el 9 de noviembre de 1989, tras 28 años dividiendo la ciudad."
+    },
+    {
+      "question": "¿Cuál de estos animales es un mamífero?",
+      "answers": [
+        {"text": "Cocodrilo"},
+        {"text": "Delfín", "val": "correct"},
+        {"text": "Tiburón"},
+        {"text": "Tortuga"}
+      ]
+    },
+    {
+      "question": "¿Quién pintó la Mona Lisa?",
+      "answers": [
+        {"text": "Miguel Ángel"},
+        {"text": "Rafael"},
+        {"text": "Leonardo da Vinci", "val": "correct"},
+        {"text": "Botticelli"}
+      ],
+      "notes": "También conocida como La Gioconda, está expuesta en el Museo del Louvre de París."
+    },
+    {
+      "question": "¿Cuál es el río más largo del mundo?",
+      "answers": [
+        {"text": "Nilo", "val": "correct"},
+        {"text": "Amazonas", "val": "correct"},
+        {"text": "Yangtsé"},
+        {"text": "Misisipi"}
+      ],
+      "notes": "Hay debate entre el Nilo (~6.650 km) y el Amazonas (~6.400-6.992 km según la medición). Ambas respuestas se consideran válidas."
+    },
+    {
+      "question": "¿Cuántos jugadores tiene un equipo de fútbol en el campo?",
+      "answers": [
+        {"text": "9"},
+        {"text": "10"},
+        {"text": "11", "val": "correct"},
+        {"text": "12"}
+      ]
+    },
+    {
+      "question": "¿Qué planeta del sistema solar es conocido como el Planeta Rojo?",
+      "answers": [
+        {"text": "Venus"},
+        {"text": "Marte", "val": "correct"},
+        {"text": "Júpiter"},
+        {"text": "Saturno"}
+      ]
+    },
+    {
+      "question": "¿Quién escribió Don Quijote de la Mancha?",
+      "answers": [
+        {"text": "Lope de Vega"},
+        {"text": "Miguel de Cervantes", "val": "correct"},
+        {"text": "Calderón de la Barca"},
+        {"text": "Francisco de Quevedo"}
+      ],
+      "notes": "Publicada en dos partes (1605 y 1615), es considerada la primera novela moderna."
+    },
+    {
+      "question": "¿Cuál es el océano más grande del mundo?",
+      "answers": [
+        {"text": "Atlántico"},
+        {"text": "Índico"},
+        {"text": "Pacífico", "val": "correct"},
+        {"text": "Ártico"}
+      ]
+    },
+    {
+      "question": "¿En qué continente está Egipto?",
+      "answers": [
+        {"text": "Asia"},
+        {"text": "África", "val": "correct"},
+        {"text": "Europa"},
+        {"text": "Ambos, África y Asia", "val": "correct"}
+      ],
+      "notes": "Egipto está principalmente en África, pero la península del Sinaí está en Asia. Se aceptan ambas respuestas."
+    },
+    {
+      "question": "¿Qué gas respiramos principalmente?",
+      "answers": [
+        {"text": "Oxígeno"},
+        {"text": "Nitrógeno", "val": "correct"},
+        {"text": "CO2"},
+        {"text": "Hidrógeno"}
+      ],
+      "notes": "La atmósfera terrestre está compuesta en un 78% de nitrógeno y solo un 21% de oxígeno."
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Saitama - One Punch Man", "val": "correct"},
+        {"text": "Krillin - Dragon Ball"},
+        {"text": "Mob - Mob Psycho 100"},
+        {"text": "Aang - Avatar"}
+      ],
+      "file": "anime_images/Saitama__One_Punch_Man.jpg",
+      "notes": "El protagonista de One Punch Man, derrota a sus enemigos de un solo puñetazo."
+    },
+    {
+      "question": "¿Cuántos continentes hay?",
+      "answers": [
+        {"text": "5"},
+        {"text": "6"},
+        {"text": "7", "val": "correct"},
+        {"text": "4"}
+      ]
+    },
+    {
+      "question": "¿Cuál de estos elementos NO es un gas noble?",
+      "answers": [
+        {"text": "Helio"},
+        {"text": "Neón"},
+        {"text": "Nitrógeno", "val": "correct"},
+        {"text": "Argón"}
+      ]
+    }
+  ]
+}

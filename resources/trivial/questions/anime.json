@@ -1,0 +1,125 @@
+{
+  "title": "Anime",
+  "questions": [
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Goku - Dragon Ball", "val": "correct"},
+        {"text": "Vegeta - Dragon Ball"},
+        {"text": "Gohan - Dragon Ball"},
+        {"text": "Broly - Dragon Ball"}
+      ],
+      "file": "anime_images/Goku__Dragon_Ball.png"
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Sasuke Uchiha - Naruto"},
+        {"text": "Naruto Uzumaki - Naruto", "val": "correct"},
+        {"text": "Kakashi Hatake - Naruto"},
+        {"text": "Itachi Uchiha - Naruto"}
+      ],
+      "file": "anime_images/Naruto_Uzumaki__Naruto.png"
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Misa Amane - Death Note"},
+        {"text": "Light Yagami - Death Note", "val": "correct"},
+        {"text": "L - Death Note"},
+        {"text": "Near - Death Note"}
+      ],
+      "file": "anime_images/Light_Yagami__Death_Note.png",
+      "notes": "Light Yagami es el protagonista de Death Note, un estudiante que encuentra un cuaderno que mata a quien escribas su nombre."
+    },
+    {
+      "question": "¿De qué anime es el personaje Levi Ackerman?",
+      "answers": [
+        {"text": "Naruto"},
+        {"text": "Attack on Titan", "val": "correct"},
+        {"text": "Bleach"},
+        {"text": "One Piece"}
+      ],
+      "file": "anime_images/Levi_Ackerman__Attack_on_Titan.jpg"
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Spike Spiegel - Cowboy Bebop", "val": "correct"},
+        {"text": "Mugen - Samurai Champloo"},
+        {"text": "Revy - Black Lagoon"},
+        {"text": "Vash - Trigun"}
+      ],
+      "file": "anime_images/Spike_Spiegel__Cowboy_Bebop.png"
+    },
+    {
+      "question": "¿Cuál es el nombre del protagonista de Fullmetal Alchemist?",
+      "answers": [
+        {"text": "Roy Mustang"},
+        {"text": "Alphonse Elric"},
+        {"text": "Edward Elric", "val": "correct"},
+        {"text": "Scar"}
+      ],
+      "file": "anime_images/Edward_Elric__Fullmetal_Alchemist__Brotherhood.jpg"
+    },
+    {
+      "question": "¿Cuántas bolas de dragón hay que reunir en Dragon Ball?",
+      "answers": [
+        {"text": "5"},
+        {"text": "6"},
+        {"text": "7", "val": "correct"},
+        {"text": "9"}
+      ]
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Ichigo Kurosaki - Bleach", "val": "correct"},
+        {"text": "Renji Abarai - Bleach"},
+        {"text": "Grimmjow - Bleach"},
+        {"text": "Ulquiorra - Bleach"}
+      ],
+      "file": "anime_images/Ichigo_Kurosaki__Bleach.png"
+    },
+    {
+      "question": "¿Qué poder tiene Luffy en One Piece?",
+      "answers": [
+        {"text": "Fuego"},
+        {"text": "Goma (Gomu Gomu)", "val": "correct"},
+        {"text": "Hielo"},
+        {"text": "Electricidad"}
+      ],
+      "notes": "Luffy comió la fruta Gomu Gomu no Mi (más tarde revelada como la Hito Hito no Mi modelo Nika)."
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Rem - Re:Zero", "val": "correct"},
+        {"text": "Ram - Re:Zero"},
+        {"text": "Emilia - Re:Zero"},
+        {"text": "Beatrice - Re:Zero"}
+      ],
+      "file": "anime_images/Rem__Re_Zero_−_Starting_Life_in_Another_World.png"
+    },
+    {
+      "question": "¿Cuál de estos anime NO es un shonen?",
+      "answers": [
+        {"text": "Naruto"},
+        {"text": "One Piece"},
+        {"text": "Sailor Moon", "val": "correct"},
+        {"text": "Dragon Ball"}
+      ],
+      "notes": "Sailor Moon es un manga shojo, dirigido a público femenino joven."
+    },
+    {
+      "question": "¿Quién es este personaje?",
+      "answers": [
+        {"text": "Lelouch vi Britannia - Code Geass", "val": "correct"},
+        {"text": "Suzaku Kururugi - Code Geass"},
+        {"text": "Light Yagami - Death Note"},
+        {"text": "Sebastian - Black Butler"}
+      ],
+      "file": "anime_images/Lelouch_vi_Britannia__Code_Geass.png"
+    }
+  ]
+}

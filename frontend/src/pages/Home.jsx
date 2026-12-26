@@ -42,6 +42,14 @@ const games = [
     path: "/animequiz",
     available: true,
   },
+  {
+    id: "trivial",
+    title: "Trivial",
+    description: "Juego multijugador de preguntas por equipos",
+    icon: "🧠",
+    path: "/trivial",
+    available: true,
+  },
 ];
 
 export default function Home() {

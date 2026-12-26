@@ -6,6 +6,7 @@ import SomaPage from "./games/soma/SomaPage";
 import DarkStoriesPage from "./games/darkstories/DarkStoriesPage";
 import SudokuPage from "./games/sudoku/SudokuPage";
 import AnimeQuizPage from "./games/animequiz/AnimeQuizPage";
+import TrivialPage from "./games/trivial/TrivialPage";
 import "./NetworkInfo.css";
 
 function NetworkInfo() {
@@ -56,6 +57,7 @@ export default function App() {
         <Route path="/darkstories" element={<DarkStoriesPage />} />
         <Route path="/sudoku" element={<SudokuPage />} />
         <Route path="/animequiz" element={<AnimeQuizPage />} />
+        <Route path="/trivial" element={<TrivialPage />} />
       </Routes>
     </BrowserRouter>
   );
