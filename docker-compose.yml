@@ -83,6 +83,7 @@ services:
     restart: always
     volumes:
       - ./frontend:/app
+      - ./resources:/resources:ro
     logging:
       options:
         max-size: 50m

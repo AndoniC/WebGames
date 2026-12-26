@@ -34,6 +34,14 @@ const games = [
     path: "/darkstories",
     available: true,
   },
+  {
+    id: "animequiz",
+    title: "Anime Quiz",
+    description: "Adivina el personaje de anime por su imagen",
+    icon: "🎌",
+    path: "/animequiz",
+    available: true,
+  },
 ];
 
 export default function Home() {
