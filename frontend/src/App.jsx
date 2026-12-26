@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import CrosswordPage from "./games/crossword/CrosswordPage";
 import SomaPage from "./games/soma/SomaPage";
 import DarkStoriesPage from "./games/darkstories/DarkStoriesPage";
+import SudokuPage from "./games/sudoku/SudokuPage";
 import "./NetworkInfo.css";
 
 function NetworkInfo() {
@@ -52,6 +53,7 @@ export default function App() {
         <Route path="/crossword" element={<CrosswordPage />} />
         <Route path="/soma" element={<SomaPage />} />
         <Route path="/darkstories" element={<DarkStoriesPage />} />
+        <Route path="/sudoku" element={<SudokuPage />} />
       </Routes>
     </BrowserRouter>
   );

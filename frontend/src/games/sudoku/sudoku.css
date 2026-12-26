@@ -1,0 +1,419 @@
+.sdk-page {
+  min-height: 100vh;
+  background: #0d1117;
+  color: #e6edf3;
+  padding: 20px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Header */
+.sdk-header {
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.sdk-back {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e6edf3;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+.sdk-back:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.sdk-title {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  background: linear-gradient(135deg, #34d399, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 4px;
+}
+
+.sdk-info {
+  font-size: 14px;
+  color: #8b949e;
+}
+
+/* Toolbar */
+.sdk-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background: linear-gradient(180deg, #1a1f2b, #161b22);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sdk-sep {
+  width: 1px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 0 4px;
+}
+
+.sdk-btn {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+}
+.sdk-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.15);
+}
+.sdk-btn:active {
+  transform: translateY(0);
+}
+
+.sdk-btn-new { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+.sdk-btn-notes { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
+.sdk-btn-notes.active {
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  box-shadow: 0 0 12px rgba(167, 139, 250, 0.4);
+}
+.sdk-btn-check { background: linear-gradient(135deg, #059669, #047857); }
+.sdk-btn-solve { background: linear-gradient(135deg, #d97706, #b45309); }
+.sdk-btn-clear { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+
+/* Modal */
+.sdk-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: sdkFadeIn 0.25s ease;
+}
+@keyframes sdkFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.sdk-modal {
+  background: #161b22;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 32px;
+  min-width: 340px;
+  max-width: 90vw;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+.sdk-modal h2 {
+  margin: 0 0 24px;
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+  background: linear-gradient(135deg, #34d399, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sdk-modal-field {
+  margin-bottom: 20px;
+}
+.sdk-modal-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8b949e;
+  margin-bottom: 10px;
+}
+
+.sdk-modal-options {
+  display: flex;
+  gap: 8px;
+}
+
+.sdk-opt {
+  flex: 1;
+  padding: 10px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #c9d1d9;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.sdk-opt:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+.sdk-opt.active {
+  background: rgba(96, 165, 250, 0.15);
+  border-color: #60a5fa;
+  color: #60a5fa;
+  box-shadow: 0 0 10px rgba(96, 165, 250, 0.2);
+}
+
+.sdk-modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 28px;
+}
+.sdk-btn-cancel {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.06);
+  color: #8b949e;
+}
+.sdk-btn-cancel:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.sdk-btn-start {
+  flex: 2;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Generating */
+.sdk-generating {
+  text-align: center;
+  font-size: 18px;
+  color: #8b949e;
+  padding: 60px 0;
+  animation: sdkPulse 1.2s ease infinite;
+}
+@keyframes sdkPulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+/* Solved banner */
+.sdk-solved-banner {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 800;
+  padding: 12px 24px;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, rgba(52, 211, 153, 0.15), rgba(96, 165, 250, 0.15));
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: 12px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #34d399;
+  animation: sdkFadeIn 0.4s ease;
+}
+
+/* Game area */
+.sdk-game-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Grid */
+.sdk-grid {
+  display: grid;
+  border: 2px solid #58a6ff;
+  border-radius: 4px;
+  background: #0d1117;
+  user-select: none;
+}
+
+.sdk-grid.size-4 {
+  width: 280px;
+  height: 280px;
+}
+.sdk-grid.size-9 {
+  width: 450px;
+  height: 450px;
+}
+.sdk-grid.size-16 {
+  width: 580px;
+  height: 580px;
+}
+
+/* Cell */
+.sdk-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  position: relative;
+  transition: background 0.12s;
+}
+.sdk-cell:hover {
+  background: rgba(96, 165, 250, 0.08);
+}
+
+.sdk-cell.border-right {
+  border-right: 2px solid #58a6ff;
+}
+.sdk-cell.border-bottom {
+  border-bottom: 2px solid #58a6ff;
+}
+
+.sdk-cell.selected {
+  background: rgba(96, 165, 250, 0.25);
+  box-shadow: inset 0 0 0 2px #58a6ff;
+}
+.sdk-cell.highlight {
+  background: rgba(96, 165, 250, 0.07);
+}
+.sdk-cell.same-value {
+  background: rgba(96, 165, 250, 0.15);
+}
+.sdk-cell.error {
+  background: rgba(220, 38, 38, 0.2);
+}
+.sdk-cell.error .sdk-cell-value {
+  color: #f87171;
+}
+
+.sdk-cell-value {
+  font-weight: 700;
+  color: #c9d1d9;
+}
+.sdk-cell.clue .sdk-cell-value {
+  color: #e6edf3;
+}
+.size-4 .sdk-cell-value { font-size: 32px; }
+.size-9 .sdk-cell-value { font-size: 22px; }
+.size-16 .sdk-cell-value { font-size: 14px; }
+
+/* Notes */
+.sdk-notes {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding: 1px;
+}
+.sdk-notes.n4 {
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+.sdk-notes.n9 {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+.sdk-notes.n16 {
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.sdk-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  font-weight: 600;
+  line-height: 1;
+}
+.sdk-note.visible {
+  color: #a78bfa;
+}
+.size-4 .sdk-note { font-size: 14px; }
+.size-9 .sdk-note { font-size: 10px; }
+.size-16 .sdk-note { font-size: 7px; }
+
+/* Numpad */
+.sdk-numpad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  max-width: 450px;
+}
+.sdk-numpad.n16 {
+  max-width: 580px;
+}
+
+.sdk-num-btn {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #c9d1d9;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.sdk-num-btn:hover {
+  background: rgba(96, 165, 250, 0.15);
+  border-color: #58a6ff;
+  transform: translateY(-1px);
+}
+.sdk-num-btn:active {
+  transform: translateY(0);
+}
+.sdk-numpad.n16 .sdk-num-btn {
+  width: 32px;
+  height: 32px;
+  font-size: 14px;
+}
+
+.sdk-num-erase {
+  background: rgba(220, 38, 38, 0.1);
+  border-color: rgba(220, 38, 38, 0.2);
+}
+.sdk-num-erase:hover {
+  background: rgba(220, 38, 38, 0.2);
+  border-color: #f87171;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .sdk-grid.size-9 {
+    width: 95vw;
+    height: 95vw;
+  }
+  .sdk-grid.size-16 {
+    width: 98vw;
+    height: 98vw;
+  }
+  .sdk-title {
+    font-size: 28px;
+  }
+  .sdk-back {
+    position: static;
+    margin-bottom: 10px;
+  }
+  .sdk-num-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+  .sdk-toolbar {
+    gap: 5px;
+    padding: 8px 10px;
+  }
+  .sdk-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}

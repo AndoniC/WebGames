@@ -16,7 +16,7 @@ const games = [
     description: "El clásico rompecabezas numérico",
     icon: "🔢",
     path: "/sudoku",
-    available: false,
+    available: true,
   },
   {
     id: "soma",
