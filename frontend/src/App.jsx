@@ -7,6 +7,7 @@ import DarkStoriesPage from "./games/darkstories/DarkStoriesPage";
 import SudokuPage from "./games/sudoku/SudokuPage";
 import AnimeQuizPage from "./games/animequiz/AnimeQuizPage";
 import TrivialPage from "./games/trivial/TrivialPage";
+import HanoiPage from "./games/hanoi/HanoiPage";
 import "./NetworkInfo.css";
 
 function NetworkInfo() {
@@ -58,6 +59,7 @@ export default function App() {
         <Route path="/sudoku" element={<SudokuPage />} />
         <Route path="/animequiz" element={<AnimeQuizPage />} />
         <Route path="/trivial" element={<TrivialPage />} />
+        <Route path="/hanoi" element={<HanoiPage />} />
       </Routes>
     </BrowserRouter>
   );

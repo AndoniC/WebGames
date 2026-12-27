@@ -50,6 +50,14 @@ const games = [
     path: "/trivial",
     available: true,
   },
+  {
+    id: "hanoi",
+    title: "Torres de Hanoi",
+    description: "El clásico rompecabezas de torres y discos",
+    icon: "🗼",
+    path: "/hanoi",
+    available: true,
+  },
 ];
 
 export default function Home() {
